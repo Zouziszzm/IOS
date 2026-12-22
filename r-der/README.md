@@ -27,5 +27,7 @@ images:
 - **EPUB & TXT Import**: Import local books via Files / iCloud Drive.
 
 <!-- portfolio-jp
-**init.Books**（`r-der`）は、SwiftUIとSwiftDataで構築されたターミナル風のiOS 17+向けマンファ＆小説リーダーです。MangaDex、FlameComics、WeebCentral、AsuraScans、Gutendex、Standard Ebooksなどの複数ソースに対応し、作品の保存やチャプターの一括ダウンロードによるオフライン読書、読書統計・ストリーク管理、ローカルEPUB/TXTインポートを備えています。
+**init.Books**（`r-der`）は、SwiftUIとSwiftDataで構築されたターミナル風のiOS 17+向けマンファ＆小説リーダーです。
+
+MangaDex、FlameComics、WeebCentral、AsuraScans、Gutendex、Standard Ebooksなどの複数ソースに対応し、作品の検索・フィルタリング・並び替え、ライブラリへの保存、チャプターの一括ダウンロードによるオフライン読書が可能です。また、Files / iCloud DriveからのローカルEPUB・TXTインポート、チャプター更新監視、1日の読書時間・WPM・読了予測・連続読書ストリークの統計表示にも対応しています。
 -->
