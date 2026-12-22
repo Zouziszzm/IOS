@@ -17,7 +17,14 @@ public struct RootTabView: View {
     @Query private var streakStates: [StreakState]
     @Query private var quotes: [Quote]
 
-    @State private var selectedTab: AppTab = .books
+    @State private var selectedTab: AppTab = {
+        if let idx = ProcessInfo.processInfo.arguments.firstIndex(of: "-initialTab"),
+           idx + 1 < ProcessInfo.processInfo.arguments.count,
+           let tab = AppTab(rawValue: ProcessInfo.processInfo.arguments[idx + 1]) {
+            return tab
+        }
+        return .books
+    }()
     @Namespace private var tabNamespace
 
     public init() {}
