@@ -1,23 +1,27 @@
+---
+title: init.Books (r-der)
+subtext: Terminal-inspired iOS manhwa & novel reader with multi-source browsing, offline downloads, and reading stats.
+order: 1
+portfolioMode: summary
+date: Dec 2026
+stack: [Swift, SwiftUI, SwiftData, iOS]
+extent: [Develop]
+contribution: Solo Developer
+category: Personal
+images:
+  - https://raw.githubusercontent.com/Zouziszzm/IOS/main/r-der/screenshots/01-books-view.png
+  - https://raw.githubusercontent.com/Zouziszzm/IOS/main/r-der/screenshots/02-stats-view.png
+  - https://raw.githubusercontent.com/Zouziszzm/IOS/main/r-der/screenshots/03-profile-view.png
+---
+
 # init.Books
 
-Terminal-inspired iOS 17+ novel reader (EPUB & TXT) built with SwiftUI and SwiftData.
+## Portfolio
 
-## Structure
-- `InitBooksCore/` — Pure Swift package with SwiftData models, EPUB/TXT parsers (`ZipArchive` + `XMLParser`), `StreakEngine` (auto-shield protection), `QuoteService` (online love/yearning quotes + offline fallback), `StatsCalculator`, and `TimeFormatter`.
-- `InitBooksApp/` — iOS 17+ SwiftUI application:
-  - `DesignSystem/` — `TerminalTheme`, `TermCard`, `TermCheckbox`, `TermBar`, `TermHatchedBar`, `TermPromptLine`, `TermHeader`
-  - `Views/Books/` — `BooksTabView`, `BookRowView`, `WeekCalendarStripView`
-  - `Views/Reader/` — `ReaderView` + `SessionTracker` (60s idle pause)
-  - `Views/Stats/` — `StatsTabView` (ASCII heatmap, block charts, WPM, ETAs)
-  - `Views/Profile/` — `ProfileTabView` (badges, levels, Files/iCloud import, reminders)
-  - `Views/Quotes/` — `QuoteShareCardView` (`ImageRenderer` PNG export)
+**init.Books** (`r-der`) is a terminal-inspired iOS 17+ manhwa and novel reader built with SwiftUI and SwiftData. It supports browsing multiple sources (MangaDex, FlameComics, WeebCentral, AsuraScans, Gutendex, and Standard Ebooks), saving series to your library, and downloading chapters for offline reading alongside local EPUB/TXT import.
 
-## Running Core Tests
-```bash
-swift test --package-path InitBooksCore
-```
-
-## Opening in Xcode
-1. Install Xcode 15+ and select it: `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
-2. Create an iOS 17+ App project in Xcode, add `InitBooksCore` as a local Swift Package dependency, and include `InitBooksApp/` sources in the app target.
-3. Enable Document Types (`public.epub`, `public.plain-text`) in Info.plist for Files / iCloud Drive / Share Sheet import.
+### Features
+- **Multi-Source Manhwa & Novel Browser**: Search, filter, and sort across multiple manhwa and novel catalogs.
+- **Save & Offline Downloads**: Bookmark series, batch-download chapters, and monitor chapter updates.
+- **Reading Stats & Streaks**: Track daily reading minutes, WPM, ETAs, and streak shields.
+- **EPUB & TXT Import**: Import local books via Files / iCloud Drive.
