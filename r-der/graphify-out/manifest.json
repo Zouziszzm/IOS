@@ -1,0 +1,566 @@
+{
+  "InitBooksApp/App/InitBooksApp.swift": {
+    "mtime": 1797336682.6869843,
+    "seen": 1797338066.480302,
+    "ast_hash": "c97ac30d429a477259c38e884a89284a",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TermBar.swift": {
+    "mtime": 1797326598.9058013,
+    "seen": 1797326779.283186,
+    "ast_hash": "89d530d9ce739fb9c801537c6abf0d35",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TermCard.swift": {
+    "mtime": 1797340494.551783,
+    "seen": 1797341300.542119,
+    "ast_hash": "123c0f819628a0a02888b66839fbc5b7",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TermCheckbox.swift": {
+    "mtime": 1797326598.899438,
+    "seen": 1797326779.2831879,
+    "ast_hash": "0d9c6197f3cff0ec2126d909c59aa5c6",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TermHeader.swift": {
+    "mtime": 1797336561.1256058,
+    "seen": 1797338066.48031,
+    "ast_hash": "2e00a27188d4ef1a3cc21fc084bdc38b",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TermPromptLine.swift": {
+    "mtime": 1797326608.837213,
+    "seen": 1797326779.283189,
+    "ast_hash": "73c3e63d292f85d5388a18aa54d4d0dc",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/DesignSystem/TerminalTheme.swift": {
+    "mtime": 1797328525.952564,
+    "seen": 1797330100.7450602,
+    "ast_hash": "6dfcdc5f0c6392b3fab7b6e22b7b4dcf",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/AppSettings.swift": {
+    "mtime": 1797341120.526002,
+    "seen": 1797341300.542121,
+    "ast_hash": "9e911f1e5125cf6a80fc42862aed7124",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/LibraryService.swift": {
+    "mtime": 1797341120.500109,
+    "seen": 1797341300.542123,
+    "ast_hash": "1eea4faa7404fde0ed36555aae1fa1b3",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/NotificationService.swift": {
+    "mtime": 1797330706.0541878,
+    "seen": 1797333393.132722,
+    "ast_hash": "6bac5e12998f8937dfd8f8f8da1d7267",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/SessionTracker.swift": {
+    "mtime": 1797336263.1287143,
+    "seen": 1797336339.572035,
+    "ast_hash": "aacadbed75189c3b57411010f048e517",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Books/BookRowView.swift": {
+    "mtime": 1797338960.2014227,
+    "seen": 1797341300.542125,
+    "ast_hash": "fe74c218b2d8995d4094850f264b4232",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Books/BooksTabView.swift": {
+    "mtime": 1797341181.3546839,
+    "seen": 1797341300.542125,
+    "ast_hash": "c94c65d74bbb9cc163e0409cce14694b",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Books/WeekCalendarStripView.swift": {
+    "mtime": 1797331622.5920074,
+    "seen": 1797333393.132725,
+    "ast_hash": "7a9c5f42f19a968634f6ce751c4b0e2a",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Profile/ProfileTabView.swift": {
+    "mtime": 1797340283.124356,
+    "seen": 1797341300.5421262,
+    "ast_hash": "f6ef3ee975625f5c656664cf6a9a234e",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Quotes/QuoteShareCardView.swift": {
+    "mtime": 1797326631.638727,
+    "seen": 1797326779.283193,
+    "ast_hash": "fc99a2f7f559419f443a214bc6ed2ef3",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Reader/ReaderView.swift": {
+    "mtime": 1797340717.1522846,
+    "seen": 1797341300.542128,
+    "ast_hash": "c37519d0217ed741a4a12467a8aa232c",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/RootTabView.swift": {
+    "mtime": 1797341147.3811297,
+    "seen": 1797341300.5421288,
+    "ast_hash": "0e986fb6306fc78b9a96ee3328e5ac13",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Stats/StatsTabView.swift": {
+    "mtime": 1797337704.771806,
+    "seen": 1797338066.480323,
+    "ast_hash": "2a20264934edb162388a14580312796d",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/GeneratedModuleMaps/InitBooksCore-Swift.h": {
+    "mtime": 1797326583.7097979,
+    "seen": 1797326779.2831948,
+    "ast_hash": "142dd08108393b09157ef68291e49374",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCore-t.build/Objects-normal/arm64/InitBooksCore-OutputFileMap.json": {
+    "mtime": 1797341212.7802405,
+    "seen": 1797341300.542135,
+    "ast_hash": "723fec0049520ab87a53d9e8d553f8f7",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCore-t.build/Objects-normal/arm64/InitBooksCore-Swift.h": {
+    "mtime": 1797326582.9213223,
+    "seen": 1797326779.283196,
+    "ast_hash": "7547e639398ee1c789543e12dbeec40a",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCore-t.build/Objects-normal/arm64/InitBooksCore-dependencies-1.json": {
+    "mtime": 1797341213.183111,
+    "seen": 1797341300.542136,
+    "ast_hash": "fe36191b335a881115ad5d61bc5ee908",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCore-t.build/Objects-normal/arm64/InitBooksCore.abi.json": {
+    "mtime": 1797341213.5842674,
+    "seen": 1797341300.5421371,
+    "ast_hash": "0a4af882c2c2f56d36e8540ae8c40bbf",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCore-t.build/Objects-normal/arm64/InitBooksCore_const_extract_protocols.json": {
+    "mtime": 1797326578.9875813,
+    "seen": 1797326779.283197,
+    "ast_hash": "401fad213a413d1b687a47f6e660d656",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCoreTests-p.build/DerivedSources/test_entry_point.swift": {
+    "mtime": 1797326583.794522,
+    "seen": 1797326779.283197,
+    "ast_hash": "30a7f6dc4afb1c4b5d22dc6976ddce20",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCoreTests-p.build/Objects-normal/arm64/InitBooksCoreTests-OutputFileMap.json": {
+    "mtime": 1797330081.162401,
+    "seen": 1797330100.7450721,
+    "ast_hash": "e8e3b214a004d960ba63081ff7121f21",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCoreTests-p.build/Objects-normal/arm64/InitBooksCoreTests-dependencies-1.json": {
+    "mtime": 1797341214.340848,
+    "seen": 1797341300.5421388,
+    "ast_hash": "656bf0704ffc9308650828b90ecc0aad",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCoreTests-p.build/Objects-normal/arm64/InitBooksCoreTests.abi.json": {
+    "mtime": 1797341214.5649714,
+    "seen": 1797341300.5421388,
+    "ast_hash": "0a4af882c2c2f56d36e8540ae8c40bbf",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/InitBooksCore.build/Debug/InitBooksCoreTests-p.build/Objects-normal/arm64/InitBooksCoreTests_const_extract_protocols.json": {
+    "mtime": 1797326578.9873445,
+    "seen": 1797326779.283199,
+    "ast_hash": "401fad213a413d1b687a47f6e660d656",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Products/Debug/InitBooksCore.swiftmodule/arm64-apple-macos.abi.json": {
+    "mtime": 1797341213.6015518,
+    "seen": 1797341300.542145,
+    "ast_hash": "0a4af882c2c2f56d36e8540ae8c40bbf",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Products/Debug/InitBooksCoreTests.swiftmodule/arm64-apple-macos.abi.json": {
+    "mtime": 1797341214.6698422,
+    "seen": 1797341300.542145,
+    "ast_hash": "0a4af882c2c2f56d36e8540ae8c40bbf",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/workspace-state.json": {
+    "mtime": 1797326572.9647615,
+    "seen": 1797326779.283201,
+    "ast_hash": "2e5a5ad2a66d6697a649f98dcd8f1c38",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Package.swift": {
+    "mtime": 1797326279.5611663,
+    "seen": 1797326779.283201,
+    "ast_hash": "73d585e1ce098f257e40f1badd9219cc",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Import/EPUBParser.swift": {
+    "mtime": 1797326330.470455,
+    "seen": 1797326779.283201,
+    "ast_hash": "768bef990bf286a4f2f7a67a66111f14",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Import/ParsedBook.swift": {
+    "mtime": 1797326316.9842615,
+    "seen": 1797326779.283202,
+    "ast_hash": "422ef38194be4ffd866e7fe093bf4a4b",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Import/TXTParser.swift": {
+    "mtime": 1797326317.0000389,
+    "seen": 1797326779.283202,
+    "ast_hash": "fb5a40ce4d3efd8f319f710e80a9371d",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Import/ZipArchive.swift": {
+    "mtime": 1797326316.9916632,
+    "seen": 1797326779.2832031,
+    "ast_hash": "919e022ea44272872c96c060e1c488a1",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/Badge.swift": {
+    "mtime": 1797336177.5877492,
+    "seen": 1797336339.572055,
+    "ast_hash": "ac67aca4cecf880d98ca7c22048e002d",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/Book.swift": {
+    "mtime": 1797341120.4821665,
+    "seen": 1797341300.542149,
+    "ast_hash": "19b2ca903bad33cdbd3d4ad4a8f1f88a",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/Category.swift": {
+    "mtime": 1797326290.638405,
+    "seen": 1797326779.283204,
+    "ast_hash": "dc7ba6ef252f710597adbc954c2d70fc",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/DayLog.swift": {
+    "mtime": 1797326290.6465845,
+    "seen": 1797326779.283205,
+    "ast_hash": "8aa4c9e513d929d80c66b17d298440da",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/Quote.swift": {
+    "mtime": 1797326302.8314707,
+    "seen": 1797326779.283205,
+    "ast_hash": "c1d4b543c1d5b912e3024988be129abd",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/ReadingSession.swift": {
+    "mtime": 1797326290.6423051,
+    "seen": 1797326779.283205,
+    "ast_hash": "964e56d2b160b0fac60436c9454f3c58",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/StreakState.swift": {
+    "mtime": 1797326302.8181345,
+    "seen": 1797326779.283206,
+    "ast_hash": "b921beccaf2ceecf943361219440bfb6",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Quotes/QuoteService.swift": {
+    "mtime": 1797337875.1181164,
+    "seen": 1797338066.48034,
+    "ast_hash": "4e56264adaba40a4b6c98b99f12e04cb",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Stats/StatsCalculator.swift": {
+    "mtime": 1797326461.476226,
+    "seen": 1797326779.283207,
+    "ast_hash": "1e69e898b9fba192e1210fcb53c9e6da",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Streaks/StreakEngine.swift": {
+    "mtime": 1797326330.4767518,
+    "seen": 1797326779.283207,
+    "ast_hash": "4a48743292a339be868067cbbbe0af81",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Utilities/TimeFormatter.swift": {
+    "mtime": 1797326302.8388681,
+    "seen": 1797326779.283207,
+    "ast_hash": "ae904e8de79f45fc2c77b2fc1cae2f8c",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Tests/InitBooksCoreTests/ParserTests.swift": {
+    "mtime": 1797326473.533009,
+    "seen": 1797326779.283208,
+    "ast_hash": "f5c24182193bb3e3d9948cb37225122d",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Tests/InitBooksCoreTests/StatsCalculatorTests.swift": {
+    "mtime": 1797326473.543318,
+    "seen": 1797326779.283208,
+    "ast_hash": "a215292b43c5321d728bc65c70823476",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Tests/InitBooksCoreTests/StreakEngineTests.swift": {
+    "mtime": 1797326473.527527,
+    "seen": 1797326779.2832088,
+    "ast_hash": "618aa30cd95f282a9da06d96ee2a58eb",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Tests/InitBooksCoreTests/TimeFormatterTests.swift": {
+    "mtime": 1797326473.5217013,
+    "seen": 1797326779.2832088,
+    "ast_hash": "147f2e03e3f4fa762c028962fdf77d3b",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/prior-build-descriptions.txt": {
+    "mtime": 1797341212.762625,
+    "seen": 1797341300.542163,
+    "ast_hash": "bbcaeff39f9ff3950b996072ef91566a",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797326690.37064,
+    "seen": 1797326779.28321,
+    "ast_hash": "ce46bf763b478719f02dbf331b7dbc53",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/SourceBrowserView.swift": {
+    "mtime": 1797341181.341773,
+    "seen": 1797341300.542133,
+    "ast_hash": "4284af34a3864d8bf111c013d2dded38",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/SplashScreenView.swift": {
+    "mtime": 1797336192.0061831,
+    "seen": 1797336339.572042,
+    "ast_hash": "ea4aa77dbad2d61d99b61d73d7519b98",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/AsuraScansService.swift": {
+    "mtime": 1797338325.3369105,
+    "seen": 1797341300.542154,
+    "ast_hash": "8dba5c9837c207851d0547fa2a77348c",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/OPDSCatalogService.swift": {
+    "mtime": 1797330028.7647548,
+    "seen": 1797330100.745086,
+    "ast_hash": "1d6fc6c65c6b55bc11482358f91b1c71",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/RateLimitedHTTPClient.swift": {
+    "mtime": 1797338658.3619568,
+    "seen": 1797341300.542156,
+    "ast_hash": "9ff1c23964c9f69e09fd33bafc03a858",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Tests/InitBooksCoreTests/SourceServiceTests.swift": {
+    "mtime": 1797341194.6196496,
+    "seen": 1797341300.542159,
+    "ast_hash": "6bb501a03d751547e0d8059c857bcd23",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/AsuraCatalogBrowserView.swift": {
+    "mtime": 1797340617.4589486,
+    "seen": 1797341300.54213,
+    "ast_hash": "19694a57fc314a4576845455402132d1",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Reader/ReaderSheetsView.swift": {
+    "mtime": 1797333665.4410963,
+    "seen": 1797336339.572038,
+    "ast_hash": "d30162a247637968cb609b58bf7e7aad",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/AsuraNovelPopupView.swift": {
+    "mtime": 1797331396.193195,
+    "seen": 1797333393.132728,
+    "ast_hash": "75908f0c756fb813ac591bc0fc566ecb",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/AsuraSeriesDetailView.swift": {
+    "mtime": 1797332679.6581945,
+    "seen": 1797333393.132729,
+    "ast_hash": "1cc25c1338f42e5afe9fcdc9042816c1",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/AsuraWebVerificationView.swift": {
+    "mtime": 1797337875.1483064,
+    "seen": 1797338066.480321,
+    "ast_hash": "a627102c1165a902307319d3d4c261d4",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/8fa3b3c8bf1f6fda540b3f44ff9280ee.xcbuilddata/build-request.json": {
+    "mtime": 1797332723.1353333,
+    "seen": 1797333393.132739,
+    "ast_hash": "5b4f43f46ad531e668d5321eafeacf49",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/8fa3b3c8bf1f6fda540b3f44ff9280ee.xcbuilddata/manifest.json": {
+    "mtime": 1797332723.1302788,
+    "seen": 1797333393.132739,
+    "ast_hash": "4e7e0099d527994bdc10e96d79c5888c",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Models/BookBookmark.swift": {
+    "mtime": 1797332667.8341644,
+    "seen": 1797333393.132745,
+    "ast_hash": "78a03e7e46efa8fe7aff40f2b9629d92",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/8fa3b3c8bf1f6fda540b3f44ff9280ee.xcbuilddata/target-graph.txt": {
+    "mtime": 1797332723.1351733,
+    "seen": 1797333393.132755,
+    "ast_hash": "862843652c5fff3b6ec4a90eb5823c1b",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+    "mtime": 1797336205.2176867,
+    "seen": 1797336339.572027,
+    "ast_hash": "67425efba4ad62a4368a0fc76becea74",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Assets.xcassets/Contents.json": {
+    "mtime": 1797336205.1913784,
+    "seen": 1797336339.572028,
+    "ast_hash": "9deb2ada1cc834bbebf8bbad9c8978a1",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/ManhwaCacheService.swift": {
+    "mtime": 1797336561.20388,
+    "seen": 1797338066.480313,
+    "ast_hash": "11b0d48368d311610dc0455b8d932aad",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Reader/ManhwaReaderView.swift": {
+    "mtime": 1797341194.5925243,
+    "seen": 1797341300.5421271,
+    "ast_hash": "8e96f07f47002caa674da5d67cfc0668",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png": {
+    "mtime": 1797336319.3139014,
+    "seen": 1797336339.5720682,
+    "ast_hash": "6ed338bb19b8bcc67d4a52e81361f75e",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Services/BatchDownloadManager.swift": {
+    "mtime": 1797340301.9736848,
+    "seen": 1797341300.542122,
+    "ast_hash": "400274bbc96b82006ef072847067759d",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Reader/DownloadVisualizerView.swift": {
+    "mtime": 1797336561.1790245,
+    "seen": 1797338066.4803169,
+    "ast_hash": "00334cb24e00a0364bd23b0fda2b6f34",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Stats/DustAreaChartView.swift": {
+    "mtime": 1797337704.74235,
+    "seen": 1797338066.480323,
+    "ast_hash": "1e07a2e5388bac4176c668880cecdab7",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/AdultManhwaBrowserView.swift": {
+    "mtime": 1797341164.8185418,
+    "seen": 1797341300.5421288,
+    "ast_hash": "9f182d3a348c5c95296be54c6c846d7a",
+    "semantic_hash": ""
+  },
+  "InitBooksApp/Views/Sources/MangaDexCatalogBrowserView.swift": {
+    "mtime": 1797340617.4411275,
+    "seen": 1797341300.542132,
+    "ast_hash": "f63784f123269cc61338b8c79b0a11e2",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/1b3124e998b21ded73e7ddea63456410.xcbuilddata/build-request.json": {
+    "mtime": 1797341212.7741878,
+    "seen": 1797341300.54214,
+    "ast_hash": "5b4f43f46ad531e668d5321eafeacf49",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/1b3124e998b21ded73e7ddea63456410.xcbuilddata/manifest.json": {
+    "mtime": 1797341212.7607903,
+    "seen": 1797341300.542141,
+    "ast_hash": "28a6f6b2c8b22329cf947161327c0b6d",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/4b1fe844e575b5f0e8d163c46437eb77.xcbuilddata/build-request.json": {
+    "mtime": 1797340339.7693574,
+    "seen": 1797341300.542141,
+    "ast_hash": "5b4f43f46ad531e668d5321eafeacf49",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/4b1fe844e575b5f0e8d163c46437eb77.xcbuilddata/manifest.json": {
+    "mtime": 1797340339.7623699,
+    "seen": 1797341300.542142,
+    "ast_hash": "655f62d8eb5e4617163327468036ba15",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/bed4eb095dd035aac735f5989442869d.xcbuilddata/build-request.json": {
+    "mtime": 1797339714.6465175,
+    "seen": 1797341300.5421429,
+    "ast_hash": "5b4f43f46ad531e668d5321eafeacf49",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/bed4eb095dd035aac735f5989442869d.xcbuilddata/manifest.json": {
+    "mtime": 1797339714.6384435,
+    "seen": 1797341300.542144,
+    "ast_hash": "9aedf2fe3a2162170aebc7e27c00e24f",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/AdultManhwaService.swift": {
+    "mtime": 1797341137.8060646,
+    "seen": 1797341300.542153,
+    "ast_hash": "6930c297c26d7a57f6b9d48f601fb441",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/FlameComicsService.swift": {
+    "mtime": 1797340268.428293,
+    "seen": 1797341300.542154,
+    "ast_hash": "6aebc039cfaa06f13efa2dbc59b404a6",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/MangaDexService.swift": {
+    "mtime": 1797341137.7889633,
+    "seen": 1797341300.542155,
+    "ast_hash": "985faebd3c1d71a580839f9fa809c4a5",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/ManhwaSourceRouter.swift": {
+    "mtime": 1797341137.82588,
+    "seen": 1797341300.542155,
+    "ast_hash": "7e40deeb0fde136c7c6e30d1a20df16a",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/Sources/InitBooksCore/Sources/WeebCentralService.swift": {
+    "mtime": 1797340556.6029248,
+    "seen": 1797341300.5421572,
+    "ast_hash": "1eae0838af31f9149dd160bfec5a283a",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/1b3124e998b21ded73e7ddea63456410.xcbuilddata/target-graph.txt": {
+    "mtime": 1797341212.7731268,
+    "seen": 1797341300.542161,
+    "ast_hash": "862843652c5fff3b6ec4a90eb5823c1b",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/4b1fe844e575b5f0e8d163c46437eb77.xcbuilddata/target-graph.txt": {
+    "mtime": 1797340339.769194,
+    "seen": 1797341300.542162,
+    "ast_hash": "862843652c5fff3b6ec4a90eb5823c1b",
+    "semantic_hash": ""
+  },
+  "InitBooksCore/.build/out/Intermediates.noindex/XCBuildData/bed4eb095dd035aac735f5989442869d.xcbuilddata/target-graph.txt": {
+    "mtime": 1797339714.646221,
+    "seen": 1797341300.542163,
+    "ast_hash": "862843652c5fff3b6ec4a90eb5823c1b",
+    "semantic_hash": ""
+  }
+}

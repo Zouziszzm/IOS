@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		046F7B1CF24DB98813E1B5E5 /* WeekCalendarStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E2FC0A334F1DDF0E304337 /* WeekCalendarStripView.swift */; };
+		05AC44093FA86FC69B2DE038 /* SourceBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AE3E74BAFA6704F38C7F74 /* SourceBrowserView.swift */; };
+		0E0189E46F1FEE4FC2E18811 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6AD6B2D809615C95BEAFA2 /* RootTabView.swift */; };
+		15284E2BDB818869AD8A7045 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D474D6AC73AA0A5451955608 /* Assets.xcassets */; };
+		21DD7168964DBB53F0169D42 /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E473F4381F7E77CDEC3F00 /* ReaderView.swift */; };
+		29FDF701ED50E1ED8FDB2F45 /* TermCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13A2EE0E7416E4BE171B6D42 /* TermCard.swift */; };
+		38A15D15DDCFC7B0416F48A9 /* AsuraCatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FCE11955540AB8365CC0712 /* AsuraCatalogBrowserView.swift */; };
+		4A1B2C3D4E5F60718293A4B5 /* MangaDexCatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2C3D4E5F60718293A4B5C6 /* MangaDexCatalogBrowserView.swift */; };
+		8E5F60718293A4B5C6D7E8F9 /* ManhwaBrowserComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F60718293A4B5C6D7E8F9A0 /* ManhwaBrowserComponents.swift */; };
+		E1F2A3B4C5D60718293A4B5C /* ManhwaSkeletonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A3B4C5D60718293A4B5C6D /* ManhwaSkeletonViews.swift */; };
+		3A4B5C6D7E8F90123456789A /* NovelCatalogBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B5C6D7E8F90123456789ABC /* NovelCatalogBrowserView.swift */; };
+		6C3D4E5F60718293A4B5C6D7 /* AdultManhwaBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4E5F60718293A4B5C6D7E8 /* AdultManhwaBrowserView.swift */; };
+		597970B524E12A1B7FB4C5A5 /* ManhwaReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD4BDC3F844F24514083D75 /* ManhwaReaderView.swift */; };
+		602B76CE0FC35C86F27F1E4C /* TermPromptLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862231F629848039A834C352 /* TermPromptLine.swift */; };
+		60AE35FF9D85063D56B0E1EE /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472C51CAB942F41523E5C9E5 /* SplashScreenView.swift */; };
+		64523D1038689AFC472F6112 /* QuoteShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646DA03414EACD725B7F95C1 /* QuoteShareCardView.swift */; };
+		65D7553C817FD1512F23BCC1 /* DustAreaChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F778BB558EC268ABE42327D9 /* DustAreaChartView.swift */; };
+		661C40504E253B538B144DD2 /* BatchDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0BB834D004A4F07CB4B01FD /* BatchDownloadManager.swift */; };
+		72259470C1455B5BF7B15F08 /* BookRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CA974D02F2D059B49455B2 /* BookRowView.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* SavedBookGridCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F60718293A4B5C6D /* SavedBookGridCard.swift */; };
+		C3D4E5F60718293A4B5C6D7E /* ChapterUpdateMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F60718293A4B5C6D7E8F /* ChapterUpdateMonitor.swift */; };
+		7760C092C0A2179A5AEB18D6 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE1A58BE51ACB70B457F9CC /* AppSettings.swift */; };
+		7A29D7CFA5A5BC6C8E48534B /* TermCheckbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59F5BBDA48BCB98914F2DD4F /* TermCheckbox.swift */; };
+		7BA06C985654B848554F2A61 /* AsuraNovelPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2E8B73406EE843C2E68CC55 /* AsuraNovelPopupView.swift */; };
+		7C1D98B1B28A4DF40944C10C /* InitBooksApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F798A0BCCE82211CE782CF4 /* InitBooksApp.swift */; };
+		902D8EDF94C07D85F54FE380 /* LibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B098F6C8595ACF7C853392 /* LibraryService.swift */; };
+		9177D8DF0AB02398BBE5E5DB /* InitBooksCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5947EFEC9198638472639E45 /* InitBooksCore */; };
+		979B22139352B8E935F6C136 /* SessionTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24ACFA2C0C4585945F65CCF6 /* SessionTracker.swift */; };
+		9D3469FF78A8FA5BDC1E70E5 /* TermHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09D61076C321A5D2FABB1C5 /* TermHeader.swift */; };
+		B0EC5C36ED6C51333C6EF8D9 /* BooksTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A11FC9FBB2E891BF8B3D00 /* BooksTabView.swift */; };
+		B39AEE5AC99FC0B6812FB91B /* AsuraSeriesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7426AB148C3ADB3F71BA175 /* AsuraSeriesDetailView.swift */; };
+		B8405E79040B3BF9490CFD5B /* ProfileTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A8E1EF0692400DF7DA5740A /* ProfileTabView.swift */; };
+		BC0309DF1BBD66B30006E41C /* AsuraWebVerificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC7019837D9746CFB3C475A1 /* AsuraWebVerificationView.swift */; };
+		BFA9371B53DCA0C9EA8186AE /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D6852EDC5E72CCC69B8BE51 /* NotificationService.swift */; };
+		D075D879A87EA72CB3B8D7B3 /* JacquardaBastarda9-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 437201CE996E0EB4B37AD6EC /* JacquardaBastarda9-Regular.ttf */; };
+		DA6B8B238DA664912B142537 /* TermBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B51E5201B88D4F44CD5A5D87 /* TermBar.swift */; };
+		DE50107098ABEC745EE49EAE /* ReaderSheetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48071111A59981C5910B5613 /* ReaderSheetsView.swift */; };
+		E6F30AB366760A4C74902FF4 /* ManhwaCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E338385BC3D3FE44FCEE551F /* ManhwaCacheService.swift */; };
+		E81D239AC8ADF4786EC4C9BD /* StatsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2218AC9FA55B78F92EA25E01 /* StatsTabView.swift */; };
+		EA016BA28606C4CCFC306450 /* DownloadVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46FF716102F8D08A6E19A1FC /* DownloadVisualizerView.swift */; };
+		F76AC707DBEB3BF6E631EF34 /* TerminalTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D54805D93B0218044F5C94A /* TerminalTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FCE11955540AB8365CC0712 /* AsuraCatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AsuraCatalogBrowserView.swift; path = InitBooksApp/Views/Sources/AsuraCatalogBrowserView.swift; sourceTree = "<group>"; };
+		5B2C3D4E5F60718293A4B5C6 /* MangaDexCatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MangaDexCatalogBrowserView.swift; path = InitBooksApp/Views/Sources/MangaDexCatalogBrowserView.swift; sourceTree = "<group>"; };
+		9F60718293A4B5C6D7E8F9A0 /* ManhwaBrowserComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ManhwaBrowserComponents.swift; path = InitBooksApp/Views/Sources/ManhwaBrowserComponents.swift; sourceTree = "<group>"; };
+		F2A3B4C5D60718293A4B5C6D /* ManhwaSkeletonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ManhwaSkeletonViews.swift; path = InitBooksApp/Views/Sources/ManhwaSkeletonViews.swift; sourceTree = "<group>"; };
+		4B5C6D7E8F90123456789ABC /* NovelCatalogBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NovelCatalogBrowserView.swift; path = InitBooksApp/Views/Sources/NovelCatalogBrowserView.swift; sourceTree = "<group>"; };
+		7D4E5F60718293A4B5C6D7E8 /* AdultManhwaBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AdultManhwaBrowserView.swift; path = InitBooksApp/Views/Sources/AdultManhwaBrowserView.swift; sourceTree = "<group>"; };
+		11E473F4381F7E77CDEC3F00 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReaderView.swift; path = InitBooksApp/Views/Reader/ReaderView.swift; sourceTree = "<group>"; };
+		13A2EE0E7416E4BE171B6D42 /* TermCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermCard.swift; path = InitBooksApp/DesignSystem/TermCard.swift; sourceTree = "<group>"; };
+		2218AC9FA55B78F92EA25E01 /* StatsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StatsTabView.swift; path = InitBooksApp/Views/Stats/StatsTabView.swift; sourceTree = "<group>"; };
+		24ACFA2C0C4585945F65CCF6 /* SessionTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SessionTracker.swift; path = InitBooksApp/Services/SessionTracker.swift; sourceTree = "<group>"; };
+		29E2FC0A334F1DDF0E304337 /* WeekCalendarStripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WeekCalendarStripView.swift; path = InitBooksApp/Views/Books/WeekCalendarStripView.swift; sourceTree = "<group>"; };
+		437201CE996E0EB4B37AD6EC /* JacquardaBastarda9-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "JacquardaBastarda9-Regular.ttf"; path = "InitBooksApp/Resources/Fonts/JacquardaBastarda9-Regular.ttf"; sourceTree = "<group>"; };
+		46FF716102F8D08A6E19A1FC /* DownloadVisualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadVisualizerView.swift; path = InitBooksApp/Views/Reader/DownloadVisualizerView.swift; sourceTree = "<group>"; };
+		472C51CAB942F41523E5C9E5 /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SplashScreenView.swift; path = InitBooksApp/Views/SplashScreenView.swift; sourceTree = "<group>"; };
+		48071111A59981C5910B5613 /* ReaderSheetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReaderSheetsView.swift; path = InitBooksApp/Views/Reader/ReaderSheetsView.swift; sourceTree = "<group>"; };
+		4A4C68C7DA7006139C672553 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = InitBooksApp/Info.plist; sourceTree = "<group>"; };
+		59F5BBDA48BCB98914F2DD4F /* TermCheckbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermCheckbox.swift; path = InitBooksApp/DesignSystem/TermCheckbox.swift; sourceTree = "<group>"; };
+		646DA03414EACD725B7F95C1 /* QuoteShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = QuoteShareCardView.swift; path = InitBooksApp/Views/Quotes/QuoteShareCardView.swift; sourceTree = "<group>"; };
+		6A8E1EF0692400DF7DA5740A /* ProfileTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileTabView.swift; path = InitBooksApp/Views/Profile/ProfileTabView.swift; sourceTree = "<group>"; };
+		6CD4BDC3F844F24514083D75 /* ManhwaReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ManhwaReaderView.swift; path = InitBooksApp/Views/Reader/ManhwaReaderView.swift; sourceTree = "<group>"; };
+		6F798A0BCCE82211CE782CF4 /* InitBooksApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InitBooksApp.swift; path = InitBooksApp/App/InitBooksApp.swift; sourceTree = "<group>"; };
+		7A6AD6B2D809615C95BEAFA2 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootTabView.swift; path = InitBooksApp/Views/RootTabView.swift; sourceTree = "<group>"; };
+		862231F629848039A834C352 /* TermPromptLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermPromptLine.swift; path = InitBooksApp/DesignSystem/TermPromptLine.swift; sourceTree = "<group>"; };
+		88A11FC9FBB2E891BF8B3D00 /* BooksTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BooksTabView.swift; path = InitBooksApp/Views/Books/BooksTabView.swift; sourceTree = "<group>"; };
+		8D54805D93B0218044F5C94A /* TerminalTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TerminalTheme.swift; path = InitBooksApp/DesignSystem/TerminalTheme.swift; sourceTree = "<group>"; };
+		967B342ADB9484A08039A778 /* InitBooksApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InitBooksApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97CA974D02F2D059B49455B2 /* BookRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookRowView.swift; path = InitBooksApp/Views/Books/BookRowView.swift; sourceTree = "<group>"; };
+		9D6852EDC5E72CCC69B8BE51 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = InitBooksApp/Services/NotificationService.swift; sourceTree = "<group>"; };
+		D4E5F60718293A4B5C6D7E8F /* ChapterUpdateMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChapterUpdateMonitor.swift; path = InitBooksApp/Services/ChapterUpdateMonitor.swift; sourceTree = "<group>"; };
+		97CA974D02F2D059B49455B2 /* BookRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookRowView.swift; path = InitBooksApp/Views/Books/BookRowView.swift; sourceTree = "<group>"; };
+		B2C3D4E5F60718293A4B5C6D /* SavedBookGridCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SavedBookGridCard.swift; path = InitBooksApp/Views/Books/SavedBookGridCard.swift; sourceTree = "<group>"; };
+		9DE1A58BE51ACB70B457F9CC /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppSettings.swift; path = InitBooksApp/Services/AppSettings.swift; sourceTree = "<group>"; };
+		B0BB834D004A4F07CB4B01FD /* BatchDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BatchDownloadManager.swift; path = InitBooksApp/Services/BatchDownloadManager.swift; sourceTree = "<group>"; };
+		B51E5201B88D4F44CD5A5D87 /* TermBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermBar.swift; path = InitBooksApp/DesignSystem/TermBar.swift; sourceTree = "<group>"; };
+		B7B098F6C8595ACF7C853392 /* LibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LibraryService.swift; path = InitBooksApp/Services/LibraryService.swift; sourceTree = "<group>"; };
+		C2E8B73406EE843C2E68CC55 /* AsuraNovelPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AsuraNovelPopupView.swift; path = InitBooksApp/Views/Sources/AsuraNovelPopupView.swift; sourceTree = "<group>"; };
+		D474D6AC73AA0A5451955608 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = InitBooksApp/Assets.xcassets; sourceTree = "<group>"; };
+		D6AE3E74BAFA6704F38C7F74 /* SourceBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SourceBrowserView.swift; path = InitBooksApp/Views/Sources/SourceBrowserView.swift; sourceTree = "<group>"; };
+		D7426AB148C3ADB3F71BA175 /* AsuraSeriesDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AsuraSeriesDetailView.swift; path = InitBooksApp/Views/Sources/AsuraSeriesDetailView.swift; sourceTree = "<group>"; };
+		E338385BC3D3FE44FCEE551F /* ManhwaCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ManhwaCacheService.swift; path = InitBooksApp/Services/ManhwaCacheService.swift; sourceTree = "<group>"; };
+		F09D61076C321A5D2FABB1C5 /* TermHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermHeader.swift; path = InitBooksApp/DesignSystem/TermHeader.swift; sourceTree = "<group>"; };
+		F778BB558EC268ABE42327D9 /* DustAreaChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DustAreaChartView.swift; path = InitBooksApp/Views/Stats/DustAreaChartView.swift; sourceTree = "<group>"; };
+		FC7019837D9746CFB3C475A1 /* AsuraWebVerificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AsuraWebVerificationView.swift; path = InitBooksApp/Views/Sources/AsuraWebVerificationView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71FE200D317990948E24D8EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9177D8DF0AB02398BBE5E5DB /* InitBooksCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5C999E731352905727541C3C = {
+			isa = PBXGroup;
+			children = (
+				D4BAA6CF3F4204D0B19A1276 /* InitBooksApp */,
+				6D159F361021D92BC3E10E55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D159F361021D92BC3E10E55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				967B342ADB9484A08039A778 /* InitBooksApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D4BAA6CF3F4204D0B19A1276 /* InitBooksApp */ = {
+			isa = PBXGroup;
+			children = (
+				4A4C68C7DA7006139C672553 /* Info.plist */,
+				6F798A0BCCE82211CE782CF4 /* InitBooksApp.swift */,
+				B51E5201B88D4F44CD5A5D87 /* TermBar.swift */,
+				13A2EE0E7416E4BE171B6D42 /* TermCard.swift */,
+				59F5BBDA48BCB98914F2DD4F /* TermCheckbox.swift */,
+				F09D61076C321A5D2FABB1C5 /* TermHeader.swift */,
+				862231F629848039A834C352 /* TermPromptLine.swift */,
+				8D54805D93B0218044F5C94A /* TerminalTheme.swift */,
+				9DE1A58BE51ACB70B457F9CC /* AppSettings.swift */,
+				B0BB834D004A4F07CB4B01FD /* BatchDownloadManager.swift */,
+				B7B098F6C8595ACF7C853392 /* LibraryService.swift */,
+				E338385BC3D3FE44FCEE551F /* ManhwaCacheService.swift */,
+				9D6852EDC5E72CCC69B8BE51 /* NotificationService.swift */,
+				D4E5F60718293A4B5C6D7E8F /* ChapterUpdateMonitor.swift */,
+				24ACFA2C0C4585945F65CCF6 /* SessionTracker.swift */,
+				97CA974D02F2D059B49455B2 /* BookRowView.swift */,
+				B2C3D4E5F60718293A4B5C6D /* SavedBookGridCard.swift */,
+				88A11FC9FBB2E891BF8B3D00 /* BooksTabView.swift */,
+				29E2FC0A334F1DDF0E304337 /* WeekCalendarStripView.swift */,
+				6A8E1EF0692400DF7DA5740A /* ProfileTabView.swift */,
+				646DA03414EACD725B7F95C1 /* QuoteShareCardView.swift */,
+				46FF716102F8D08A6E19A1FC /* DownloadVisualizerView.swift */,
+				6CD4BDC3F844F24514083D75 /* ManhwaReaderView.swift */,
+				48071111A59981C5910B5613 /* ReaderSheetsView.swift */,
+				11E473F4381F7E77CDEC3F00 /* ReaderView.swift */,
+				7A6AD6B2D809615C95BEAFA2 /* RootTabView.swift */,
+				0FCE11955540AB8365CC0712 /* AsuraCatalogBrowserView.swift */,
+				5B2C3D4E5F60718293A4B5C6 /* MangaDexCatalogBrowserView.swift */,
+				9F60718293A4B5C6D7E8F9A0 /* ManhwaBrowserComponents.swift */,
+				F2A3B4C5D60718293A4B5C6D /* ManhwaSkeletonViews.swift */,
+				4B5C6D7E8F90123456789ABC /* NovelCatalogBrowserView.swift */,
+				7D4E5F60718293A4B5C6D7E8 /* AdultManhwaBrowserView.swift */,
+				C2E8B73406EE843C2E68CC55 /* AsuraNovelPopupView.swift */,
+				D7426AB148C3ADB3F71BA175 /* AsuraSeriesDetailView.swift */,
+				FC7019837D9746CFB3C475A1 /* AsuraWebVerificationView.swift */,
+				D6AE3E74BAFA6704F38C7F74 /* SourceBrowserView.swift */,
+				472C51CAB942F41523E5C9E5 /* SplashScreenView.swift */,
+				F778BB558EC268ABE42327D9 /* DustAreaChartView.swift */,
+				2218AC9FA55B78F92EA25E01 /* StatsTabView.swift */,
+				D474D6AC73AA0A5451955608 /* Assets.xcassets */,
+				437201CE996E0EB4B37AD6EC /* JacquardaBastarda9-Regular.ttf */,
+			);
+			name = InitBooksApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B15C8D576B8EFD41B1E276A5 /* InitBooksApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59951E028597D5F6CDB8358C /* Build configuration list for PBXNativeTarget "InitBooksApp" */;
+			buildPhases = (
+				A7BB88F141516E17F21602B2 /* Sources */,
+				71FE200D317990948E24D8EE /* Frameworks */,
+				AF5FE74DAAF3C2BCB23F9A40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InitBooksApp;
+			packageProductDependencies = (
+				5947EFEC9198638472639E45 /* InitBooksCore */,
+			);
+			productName = InitBooksApp;
+			productReference = 967B342ADB9484A08039A778 /* InitBooksApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5CD759D4193846E4910FD9BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 66C115E9D28FAC0EC0475D61 /* Build configuration list for PBXProject "InitBooksApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5C999E731352905727541C3C;
+			packageReferences = (
+				24CE963F9375C77100C9F8E9 /* XCLocalSwiftPackageReference "InitBooksCore" */,
+			);
+			productRefGroup = 6D159F361021D92BC3E10E55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B15C8D576B8EFD41B1E276A5 /* InitBooksApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF5FE74DAAF3C2BCB23F9A40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15284E2BDB818869AD8A7045 /* Assets.xcassets in Resources */,
+				D075D879A87EA72CB3B8D7B3 /* JacquardaBastarda9-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A7BB88F141516E17F21602B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C1D98B1B28A4DF40944C10C /* InitBooksApp.swift in Sources */,
+				DA6B8B238DA664912B142537 /* TermBar.swift in Sources */,
+				29FDF701ED50E1ED8FDB2F45 /* TermCard.swift in Sources */,
+				7A29D7CFA5A5BC6C8E48534B /* TermCheckbox.swift in Sources */,
+				9D3469FF78A8FA5BDC1E70E5 /* TermHeader.swift in Sources */,
+				602B76CE0FC35C86F27F1E4C /* TermPromptLine.swift in Sources */,
+				F76AC707DBEB3BF6E631EF34 /* TerminalTheme.swift in Sources */,
+				7760C092C0A2179A5AEB18D6 /* AppSettings.swift in Sources */,
+				661C40504E253B538B144DD2 /* BatchDownloadManager.swift in Sources */,
+				902D8EDF94C07D85F54FE380 /* LibraryService.swift in Sources */,
+				E6F30AB366760A4C74902FF4 /* ManhwaCacheService.swift in Sources */,
+				BFA9371B53DCA0C9EA8186AE /* NotificationService.swift in Sources */,
+				C3D4E5F60718293A4B5C6D7E /* ChapterUpdateMonitor.swift in Sources */,
+				979B22139352B8E935F6C136 /* SessionTracker.swift in Sources */,
+				72259470C1455B5BF7B15F08 /* BookRowView.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* SavedBookGridCard.swift in Sources */,
+				B0EC5C36ED6C51333C6EF8D9 /* BooksTabView.swift in Sources */,
+				046F7B1CF24DB98813E1B5E5 /* WeekCalendarStripView.swift in Sources */,
+				B8405E79040B3BF9490CFD5B /* ProfileTabView.swift in Sources */,
+				64523D1038689AFC472F6112 /* QuoteShareCardView.swift in Sources */,
+				EA016BA28606C4CCFC306450 /* DownloadVisualizerView.swift in Sources */,
+				597970B524E12A1B7FB4C5A5 /* ManhwaReaderView.swift in Sources */,
+				DE50107098ABEC745EE49EAE /* ReaderSheetsView.swift in Sources */,
+				21DD7168964DBB53F0169D42 /* ReaderView.swift in Sources */,
+				0E0189E46F1FEE4FC2E18811 /* RootTabView.swift in Sources */,
+				38A15D15DDCFC7B0416F48A9 /* AsuraCatalogBrowserView.swift in Sources */,
+				4A1B2C3D4E5F60718293A4B5 /* MangaDexCatalogBrowserView.swift in Sources */,
+				8E5F60718293A4B5C6D7E8F9 /* ManhwaBrowserComponents.swift in Sources */,
+				E1F2A3B4C5D60718293A4B5C /* ManhwaSkeletonViews.swift in Sources */,
+				3A4B5C6D7E8F90123456789A /* NovelCatalogBrowserView.swift in Sources */,
+				6C3D4E5F60718293A4B5C6D7 /* AdultManhwaBrowserView.swift in Sources */,
+				7BA06C985654B848554F2A61 /* AsuraNovelPopupView.swift in Sources */,
+				B39AEE5AC99FC0B6812FB91B /* AsuraSeriesDetailView.swift in Sources */,
+				BC0309DF1BBD66B30006E41C /* AsuraWebVerificationView.swift in Sources */,
+				05AC44093FA86FC69B2DE038 /* SourceBrowserView.swift in Sources */,
+				60AE35FF9D85063D56B0E1EE /* SplashScreenView.swift in Sources */,
+				65D7553C817FD1512F23BCC1 /* DustAreaChartView.swift in Sources */,
+				E81D239AC8ADF4786EC4C9BD /* StatsTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		067617F0DB170C514E32F561 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8BE376A548FC44A6E09DEAA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NY37YJFU65;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InitBooksApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.static.initbooks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B6D426D37C7D25133D1A04A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NY37YJFU65;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InitBooksApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.static.initbooks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F9A6343E99878571BED5098C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		59951E028597D5F6CDB8358C /* Build configuration list for PBXNativeTarget "InitBooksApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6D426D37C7D25133D1A04A6 /* Debug */,
+				8BE376A548FC44A6E09DEAA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		66C115E9D28FAC0EC0475D61 /* Build configuration list for PBXProject "InitBooksApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				067617F0DB170C514E32F561 /* Debug */,
+				F9A6343E99878571BED5098C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		24CE963F9375C77100C9F8E9 /* XCLocalSwiftPackageReference "InitBooksCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = InitBooksCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5947EFEC9198638472639E45 /* InitBooksCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = InitBooksCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5CD759D4193846E4910FD9BB /* Project object */;
+}
