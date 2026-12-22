@@ -1,5 +1,5 @@
 ---
-title: init.Books (r-der)
+title: r-der
 subtext: Terminal-inspired iOS manhwa & novel reader with multi-source browsing, offline downloads, and reading stats.
 order: 1
 portfolioMode: summary
