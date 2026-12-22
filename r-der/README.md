@@ -25,3 +25,7 @@ images:
 - **Save & Offline Downloads**: Bookmark series, batch-download chapters, and monitor chapter updates.
 - **Reading Stats & Streaks**: Track daily reading minutes, WPM, ETAs, and streak shields.
 - **EPUB & TXT Import**: Import local books via Files / iCloud Drive.
+
+<!-- portfolio-jp
+**init.Books**（`r-der`）は、SwiftUIとSwiftDataで構築されたターミナル風のiOS 17+向けマンファ＆小説リーダーです。MangaDex、FlameComics、WeebCentral、AsuraScans、Gutendex、Standard Ebooksなどの複数ソースに対応し、作品の保存やチャプターの一括ダウンロードによるオフライン読書、読書統計・ストリーク管理、ローカルEPUB/TXTインポートを備えています。
+-->
